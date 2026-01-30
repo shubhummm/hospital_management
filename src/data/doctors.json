@@ -1,0 +1,41 @@
+[
+  {
+    "id": "d1",
+    "name": "Dr. Priya Sharma",
+    "specialty": "Cardiology",
+    "years": 12,
+    "rating": 4.8,
+    "bio": "Experienced cardiologist focusing on preventive care and minimally invasive interventions.",
+    "image": "https://i.pravatar.cc/150?img=12",
+    "availability": [
+      { "date": "2026-02-02", "slots": ["09:00", "10:00", "15:00"] },
+      { "date": "2026-02-03", "slots": ["11:00", "13:00", "16:00"] }
+    ]
+  },
+  {
+    "id": "d2",
+    "name": "Dr. Arjun Mehta",
+    "specialty": "Dermatology",
+    "years": 8,
+    "rating": 4.5,
+    "bio": "Skin specialist with expertise in cosmetic dermatology and acne management.",
+    "image": "https://i.pravatar.cc/150?img=5",
+    "availability": [
+      { "date": "2026-02-02", "slots": ["09:30", "14:00", "16:30"] },
+      { "date": "2026-02-04", "slots": ["10:00", "12:00"] }
+    ]
+  },
+  {
+    "id": "d3",
+    "name": "Dr. Suman Rao",
+    "specialty": "Pediatrics",
+    "years": 6,
+    "rating": 4.7,
+    "bio": "Child health and immunization specialist with a warm approach to families.",
+    "image": "https://i.pravatar.cc/150?img=25",
+    "availability": [
+      { "date": "2026-02-05", "slots": ["08:30", "09:30", "11:00"] },
+      { "date": "2026-02-06", "slots": ["10:00", "13:00"] }
+    ]
+  }
+]

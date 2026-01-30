@@ -1,0 +1,20 @@
+:root { --app-max-width: 1200px }
+
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: #f8f9fa;
+}
+
+.container-fluid { width: 100%; padding-left: 1rem; padding-right: 1rem; }
+
+header .MuiToolbar-root { gap: 1rem }
+
+main { padding-top: 1.5rem; padding-bottom: 1.5rem }
+
+.logo { height: 3.5rem }
+
+.card { padding: 1rem }
+
+.min-vh-100 { min-height: 100vh }
+
+.mt-auto { margin-top: auto }
