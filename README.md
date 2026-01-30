@@ -28,6 +28,17 @@ Open http://localhost:5173 in your browser.
 - `src/components` — reusable UI components
 - `src/pages` — top-level routes/pages
 
+## 📸 Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### Doctor Listing
+![Doctors](screenshots/Dashboard.png)
+
+### Booking Page
+![Booking](screenshots/Booking.png)
+
 ## Notes
 
 This is a front-end demo that uses mock data and localStorage. It is intended as a starting point for adding backend APIs, authentication, and more advanced features.
